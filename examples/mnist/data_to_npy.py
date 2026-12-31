@@ -13,4 +13,4 @@ x = x.flatten() / 255.
 x = x.astype(np.float32)
 
 print(x.dtype, x.shape)
-np.save('5.npy', x)
+np.save('7.npy', x)
